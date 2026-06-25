@@ -1,0 +1,53 @@
+[
+  {
+    "timestamp": "2026-05-24T17:07:29.219486",
+    "user_id": "doctor_001",
+    "file_id": 1,
+    "is_anomaly": false,
+    "confidence_score": 0.0973,
+    "reasons": [],
+    "action": "ALLOW"
+  },
+  {
+    "timestamp": "2026-05-24T17:07:29.293838",
+    "user_id": "attacker_001",
+    "file_id": 1,
+    "is_anomaly": true,
+    "confidence_score": -0.205,
+    "reasons": [
+      "unusual hour",
+      "high access frequency",
+      "high failure rate",
+      "mass file access",
+      "rapid repeated access"
+    ],
+    "action": "BLOCK"
+  },
+  {
+    "timestamp": "2026-05-24T17:07:29.370956",
+    "user_id": "attacker_002",
+    "file_id": 1,
+    "is_anomaly": true,
+    "confidence_score": -0.1778,
+    "reasons": [
+      "high access frequency",
+      "high failure rate",
+      "rapid repeated access"
+    ],
+    "action": "BLOCK"
+  },
+  {
+    "timestamp": "2026-05-24T17:07:29.439142",
+    "user_id": "attacker_003",
+    "file_id": 1,
+    "is_anomaly": true,
+    "confidence_score": -0.1924,
+    "reasons": [
+      "unusual hour",
+      "high access frequency",
+      "mass file access",
+      "rapid repeated access"
+    ],
+    "action": "BLOCK"
+  }
+]

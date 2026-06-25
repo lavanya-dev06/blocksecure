@@ -1,0 +1,7 @@
+{
+  "original_file": "test_document.txt",
+  "iv": "IHALnnUMNWmrwmttNuUnxg==",
+  "encrypted_key": "hisnXERe6RDcXwfEJq2sJ93zo57BBmIC98HJEAUL2BQaOP2qKGhLCwf2KmvTGU+jzOue6EQ9efK5+KXnUoLTsP2MwQlEOHWoZIeeSFjQbSxXjb40aGFFLtLyjob4iyuZgFtJlEuUqlQfC/kOojkSk7IFw6kJE2kOiOdDxrsGNsdQitCfzlMsGaxmECKienYsEUB+3KOI9s/IGNQOoLhR2+DngxWHSINVroSWpDIdilLRWBCvKSddcQlCZVRbf+urWs80W9lytvCaQrbbCbpRgEgHLuNEA5vVRdV81Xl5kdOIqLpdPKuK6UPEEbu63qd8cMTML7Aq5uTn67IjNr04ig==",
+  "file_hash": "10a6a665f31b7f54e0a4d2b087e57819083b614f341951ff924af66401d8da92",
+  "encryption": "AES-256-CBC + RSA-OAEP (Kyber-ready)"
+}

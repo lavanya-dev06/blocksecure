@@ -1,0 +1,24 @@
+{
+  "user_id": "doctor_001",
+  "file_id": 1,
+  "authorized_hash": "8796620750424065213066754092118282416653352147708512698974665757450070493465",
+  "proof_valid": true,
+  "proof_data": {
+    "pi_a": [
+      "simulated_proof_a1",
+      "simulated_proof_a2"
+    ],
+    "pi_b": [
+      "simulated_proof_b1",
+      "simulated_proof_b2"
+    ],
+    "pi_c": [
+      "simulated_proof_c1",
+      "simulated_proof_c2"
+    ]
+  },
+  "public_signals": [
+    "8796620750424065213066754092118282416653352147708512698974665757450070493465",
+    "1"
+  ]
+}
